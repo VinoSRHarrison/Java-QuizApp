@@ -1,0 +1,30 @@
+============================================================
+QUIZ ANALYTICS REPORT
+============================================================
+
+Quiz ID: QZ101
+Quiz Title: Java Basics Quiz
+Description: Covers variables, types, control flow
+Time Limit: 20 minutes
+Passing Score: 70%
+Attempt Limit: 3
+Start Date: 2025-10-01
+End Date: 2025-12-31
+
+----------------------------------------
+PERFORMANCE SUMMARY
+----------------------------------------
+Average: 13.00/20
+Highest: 20/20
+Attempts: 5
+
+----------------------------------------
+PER-QUESTION ANALYSIS
+----------------------------------------
+Question Q1: 33.3%
+Question Q2: 100.0%
+Question Q3: 100.0%
+
+============================================================
+Report generated on: 2025-10-26T07:18:11.246679200
+============================================================
